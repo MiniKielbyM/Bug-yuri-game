@@ -1,12 +1,8 @@
 # CHREMATOS
 
-A post-apocalyptic 2D adventure about a world rebuilt by insects after humanity's fall. The story leans into its themes with a very deliberate, almost unmistakable symbolism.
+<img width="2560" height="1181" alt="image" src="https://github.com/user-attachments/assets/b2e8def4-f36f-4cd0-9ea9-c4e466dd3165" />
 
-## About the game
-
-Humanity collapsed nearly 3,000 years ago after destroying itself with its own weapons. Radiation poisoned the world, and most life was lost. From the ruins, insects rose to build a new civilization.
-
-This project explores that idea through a stylized 2D world, narrative scenes, and exploration-focused gameplay.
+a silly lil game about bugs and theyre girls and they kiss and then they destroy capitalism.
 
 ## Built with
 
@@ -15,11 +11,9 @@ This project explores that idea through a stylized 2D world, narrative scenes, a
 
 ## Features
 
-- Story-driven intro and cutscene experience
-- 2D platforming and exploration
-- Main menu and pause/escape menu flow
-- Save system support
-- Custom characters, UI, and environment assets
+- Save system (it sorta works :3)
+- 2 WHOLE BOSS FIGHTS :OOOOOO
+- uhhhh thats it ig.
 
 ## Running the game
 
@@ -33,13 +27,6 @@ This project explores that idea through a stylized 2D world, narrative scenes, a
 - Open the project in Unity
 - Open the desired scene from the Scenes folder
 - Use Build Settings to build for your platform of choice
-
-## Project structure
-
-- Assets/Scenes - Game scenes such as the main menu, intro cutscene, and levels
-- Assets/Scripts - Gameplay, UI, player, and save system code
-- Assets/Prefabs - Reusable game objects and level pieces
-- Assets/Sprites - Art assets for characters, levels, and UI
 
 ## Notes
 
